@@ -1080,7 +1080,6 @@ add list=dpbr-CT address=122.240.0.0/13
 add list=dpbr-CT address=122.248.48.0/21
 add list=dpbr-CT address=122.248.56.0/22
 add list=dpbr-CT address=123.49.192.0/23
-add list=dpbr-CT address=123.49.245.0/24
 add list=dpbr-CT address=123.52.0.0/14
 add list=dpbr-CT address=123.58.0.0/19
 add list=dpbr-CT address=123.58.224.0/19
@@ -3459,7 +3458,6 @@ add list=dpbr-CT address=38.247.38.0/23
 add list=dpbr-CT address=39.96.0.0/13
 add list=dpbr-CT address=39.104.0.0/14
 add list=dpbr-CT address=39.108.0.0/16
-add list=dpbr-CT address=39.109.50.0/23
 add list=dpbr-CT address=39.125.80.0/24
 add list=dpbr-CT address=40.72.0.0/15
 add list=dpbr-CT address=40.125.128.0/17
@@ -3886,7 +3884,6 @@ add list=dpbr-CT address=82.139.194.0/24
 add list=dpbr-CT address=82.139.204.0/24
 add list=dpbr-CT address=82.139.219.0/24
 add list=dpbr-CT address=82.152.129.0/24
-add list=dpbr-CT address=82.152.142.0/24
 add list=dpbr-CT address=82.153.216.0/24
 add list=dpbr-CT address=82.156.0.0/15
 add list=dpbr-CT address=87.76.221.0/24
@@ -4084,6 +4081,7 @@ add list=dpbr-CT address=103.135.195.0/24
 add list=dpbr-CT address=103.135.196.0/22
 add list=dpbr-CT address=103.139.172.0/23
 add list=dpbr-CT address=103.142.96.0/23
+add list=dpbr-CT address=103.142.102.0/24
 add list=dpbr-CT address=103.144.66.0/23
 add list=dpbr-CT address=103.145.42.0/23
 add list=dpbr-CT address=103.150.24.0/23
@@ -4619,6 +4617,7 @@ add list=dpbr-CT address=123.49.194.0/24
 add list=dpbr-CT address=123.49.231.0/24
 add list=dpbr-CT address=123.49.240.0/24
 add list=dpbr-CT address=123.49.242.0/23
+add list=dpbr-CT address=123.49.245.0/24
 add list=dpbr-CT address=123.56.0.0/15
 add list=dpbr-CT address=123.58.18.0/24
 add list=dpbr-CT address=123.58.160.0/20
@@ -5027,6 +5026,7 @@ add list=dpbr-CT address=195.96.130.0/23
 add list=dpbr-CT address=198.23.184.0/24
 add list=dpbr-CT address=198.23.195.0/24
 add list=dpbr-CT address=199.19.20.0/23
+add list=dpbr-CT address=199.19.22.0/24
 add list=dpbr-CT address=199.182.239.0/24
 add list=dpbr-CT address=199.190.46.0/24
 add list=dpbr-CT address=202.6.202.0/23
